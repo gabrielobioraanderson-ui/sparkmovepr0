@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sparkmovepro | Professional Cleaning Services</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'poppins': ['Poppins', 'sans-serif'],
+                    },
+                    colors: {
+                        'primary': '#004d40',
+                        'primary-dark': '#1d7879',
+                        'secondary': '#264653',
+                        'accent': '#e9c46a',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-poppins bg-gray-50 text-gray-800">
+    <!-- Header/Navigation -->
+    <header class="sticky top-0 z-50 bg-white shadow-md">
+        <div class="container mx-auto px-4 py-4">
+            <div class="flex justify-between items-center">
+                <a href="#" class="flex items-center space-x-2 text-2xl font-bold text-primary">
+                    <i class="fas fa-broom"></i>
+                    <span>Sparkmovepro</span>
+                </a>
+                
+                <nav class="hidden md:flex space-x-8">
+                    <a href="#home" class="font-medium hover:text-primary transition">Home</a>
+                    <a href="#services" class="font-medium hover:text-primary transition">Services</a>
+                    <a href="#booking" class="font-medium hover:text-primary transition">Booking</a>
+                    <a href="#about" class="font-medium hover:text-primary transition">About</a>
+                    <a href="#contact" class="font-medium hover:text-primary transition">Contact</a>
+                </nav>
+                
+                <div class="md:hidden">
+                    <button id="menuBtn" class="text-2xl text-primary" title="yj">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                </div>
+            </div>
+            
+            <!-- Mobile Menu -->
+            <div id="mobileMenu" class="hidden md:hidden mt-4 space-y-3 pb-2">
+                <a href="#home" class="block font-medium hover:text-primary">Home</a>
+                <a href="#services" class="block font-medium hover:text-primary">Services</a>
+                <a href="#booking" class="block font-medium hover:text-primary">Booking</a>
+                <a href="#about" class="block font-medium hover:text-primary">About</a>
+                <a href="#contact" class="block font-medium hover:text-primary">Contact</a>
+            </div>
+        </div>
+    </header>
+
+
+    <!-- Hero Section -->
+    <section id="home" class="bg-gradient-to-r from-primary to-primary-dark text-white py-16 md:py-24">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/2 mb-10 md:mb-0">
+                    <h1 class="text-4xl md:text-5xl font-bold mb-6">Professional Cleaning Services</h1>
+                    <p class="text-xl mb-8 opacity-90">We provide top-quality residential and commercial cleaning with flexible scheduling and eco-friendly products.</p>
+                    <a href="quote.html" class="inline-block bg-accent text-secondary px-8 py-3 rounded-lg font-bold text-lg hover:bg-yellow-500 transition duration-300">
+                        Get Quote <i class="fas fa-arrow-right ml-2"></i>
+                    </a>
+                </div>
+                <div class="md:w-1/2">
+                    <!-- Company About Section -->
+                    <div class="bg-white/10 backdrop-blur-sm rounded-xl p-8 border border-white/20">
+                        <h2 class="text-2xl font-bold mb-4">Why Choose Sparkmovepro?</h2>
+                        <p class="mb-4 opacity-90">With over 15 years of experience, Sparkmovepro has been transforming homes and businesses into spotless, healthy environments.</p>
+                        
+                        <div class="space-y-4">
+                            <div class="flex items-start">
+                                <i class="fas fa-check-circle text-accent mt-1 mr-3"></i>
+                                <span>Fully licensed, bonded, and insured cleaning professionals</span>
+                            </div>
+                            <div class="flex items-start">
+                                <i class="fas fa-check-circle text-accent mt-1 mr-3"></i>
+                                <span>Eco-friendly cleaning products safe for children and pets</span>
+                            </div>
+                            <div class="flex items-start">
+                                <i class="fas fa-check-circle text-accent mt-1 mr-3"></i>
+                                <span>100% satisfaction guarantee on all our services</span>
+                            </div>
+                            <div class="flex items-start">
+                                <i class="fas fa-check-circle text-accent mt-1 mr-3"></i>
+                                <span>Background-checked and trained cleaning specialists</span>
+                            </div>
+                        </div>
+                        
+                        <!-- Testimonial -->
+                        <div class="mt-8 pt-6 border-t border-white/20">
+                            <div class="flex items-center mb-3">
+                                <div class="text-accent text-2xl mr-1">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                            </div>
+                            <p class="italic mb-4">"Sparkmovepro transformed our office! The team is professional, thorough, and always on time. We've been using their services for 2 years and couldn't be happier."</p>
+                            <div class="flex items-center">
+                                <div class="w-10 h-10 bg-accent rounded-full flex items-center justify-center text-secondary font-bold mr-3">
+                                    SJ
+                                </div>
+                                <div>
+                                    <div class="font-bold">Sarah Johnson</div>
+                                    <div class="text-sm opacity-80">Office Manager, TechCorp Inc.</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Services Section -->
+    <section id="services" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-secondary mb-4">Our Cleaning Services</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">We offer a wide range of professional cleaning services tailored to your needs.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Service 1 -->
+                <div class="bg-gray-50 rounded-xl p-6 shadow-lg hover:shadow-xl transition duration-300">
+                    <div class="text-primary text-4xl mb-4">
+                        <i class="fas fa-home"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-secondary mb-3">Residential Cleaning</h3>
+                    <p class="text-gray-600 mb-4">Complete home cleaning including living areas, bedrooms, kitchens, and bathrooms.</p>
+                    <ul class="space-y-2 mb-6">
+                        <li class="flex items-center"><i class="fas fa-check text-primary mr-2"></i> Regular maintenance cleaning</li>
+                        <li class="flex items-center"><i class="fas fa-check text-primary mr-2"></i> Deep cleaning</li>
+                        <li class="flex items-center"><i class="fas fa-check text-primary mr-2"></i> Move-in/move-out cleaning</li>
+                    </ul>
+                    <div class="text-primary font-bold text-lg">From $99</div>
+                </div>
+                
+                <!-- Service 2 -->
+                <div class="bg-gray-50 rounded-xl p-6 shadow-lg hover:shadow-xl transition duration-300">
+                    <div class="text-primary text-4xl mb-4">
+                        <i class="fas fa-building"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-secondary mb-3">Commercial Cleaning</h3>
+                    <p class="text-gray-600 mb-4">Office, retail, and commercial space cleaning to maintain a professional environment.</p>
+                    <ul class="space-y-2 mb-6">
+                        <li class="flex items-center"><i class="fas fa-check text-primary mr-2"></i> Daily office cleaning</li>
+                        <li class="flex items-center"><i class="fas fa-check text-primary mr-2"></i> Window cleaning</li>
+                        <li class="flex items-center"><i class="fas fa-check text-primary mr-2"></i> Floor maintenance</li>
+                    </ul>
+                    <div class="text-primary font-bold text-lg">From $199</div>
+                </div>
+                
+                <!-- Service 3 -->
+                <div class="bg-gray-50 rounded-xl p-6 shadow-lg hover:shadow-xl transition duration-300">
+                    <div class="text-primary text-4xl mb-4">
+                        <i class="fas fa-couch"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-secondary mb-3">Carpet & Upholstery</h3>
+                    <p class="text-gray-600 mb-4">Deep cleaning for carpets, rugs, sofas, and other upholstered furniture.</p>
+                    <ul class="space-y-2 mb-6">
+                        <li class="flex items-center"><i class="fas fa-check text-primary mr-2"></i> Steam cleaning</li>
+                        <li class="flex items-center"><i class="fas fa-check text-primary mr-2"></i> Stain removal</li>
+                        <li class="flex items-center"><i class="fas fa-check text-primary mr-2"></i> Deodorizing</li>
+                    </ul>
+                    <div class="text-primary font-bold text-lg">From $79</div>
+                </div>
+                
+                <!-- Service 4 -->
+                <div class="bg-gray-50 rounded-xl p-6 shadow-lg hover:shadow-xl transition duration-300">
+                    <div class="text-primary text-4xl mb-4">
+                        <i class="fas fa-window-restore"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-secondary mb-3">Window Cleaning</h3>
+                    <p class="text-gray-600 mb-4">Interior and exterior window cleaning for residential and commercial properties.</p>
+                    <ul class="space-y-2 mb-6">
+                        <li class="flex items-center"><i class="fas fa-check text-primary mr-2"></i> Interior windows</li>
+                        <li class="flex items-center"><i class="fas fa-check text-primary mr-2"></i> Exterior windows</li>
+                        <li class="flex items-center"><i class="fas fa-check text-primary mr-2"></i> High-rise window cleaning</li>
+                    </ul>
+                    <div class="text-primary font-bold text-lg">From $49</div>
+                </div>
+                
+                <!-- Service 5 -->
+                <div class="bg-gray-50 rounded-xl p-6 shadow-lg hover:shadow-xl transition duration-300">
+                    <div class="text-primary text-4xl mb-4">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-secondary mb-3">Eco-Friendly Cleaning</h3>
+                    <p class="text-gray-600 mb-4">Green cleaning with environmentally friendly products that are safe for families and pets.</p>
+                    <ul class="space-y-2 mb-6">
+                        <li class="flex items-center"><i class="fas fa-check text-primary mr-2"></i> Non-toxic products</li>
+                        <li class="flex items-center"><i class="fas fa-check text-primary mr-2"></i> Sustainable methods</li>
+                        <li class="flex items-center"><i class="fas fa-check text-primary mr-2"></i> Hypoallergenic solutions</li>
+                    </ul>
+                    <div class="text-primary font-bold text-lg">From $109</div>
+                </div>
+                
+                <!-- Service 6 -->
+                <div class="bg-gray-50 rounded-xl p-6 shadow-lg hover:shadow-xl transition duration-300">
+                    <div class="text-primary text-4xl mb-4">
+                        <i class="fas fa-hand-sparkles"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-secondary mb-3">Specialized Cleaning</h3>
+                    <p class="text-gray-600 mb-4">Post-construction, event cleanup, and other specialized cleaning services.</p>
+                    <ul class="space-y-2 mb-6">
+                        <li class="flex items-center"><i class="fas fa-check text-primary mr-2"></i> Post-construction</li>
+                        <li class="flex items-center"><i class="fas fa-check text-primary mr-2"></i> Event cleanup</li>
+                        <li class="flex items-center"><i class="fas fa-check text-primary mr-2"></i> Emergency cleaning</li>
+                    </ul>
+                    <div class="text-primary font-bold text-lg">From $149</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Booking Section -->
+    <section id="booking" class="py-16 bg-gray-100">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-secondary mb-4">Book a Cleaning Service</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">Get an instant quote or schedule your cleaning service in just a few easy steps.</p>
+                <a href="quote.html" class="inline-block bg-accent text-secondary px-8 py-3 rounded-lg font-bold text-lg hover:bg-yellow-500 transition duration-300 mr-4">
+                    Get Instant Quote <i class="fas fa-calculator ml-2"></i>
+                </a>
+            </div>
+            
+            <div class="max-w-4xl mx-auto bg-white rounded-xl shadow-lg p-6 md:p-8">
+                <form id="bookingForm">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+                        <div>
+                            <label class="block text-gray-700 mb-2" for="name">Full Name</label>
+                            <input type="text" id="name" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary" required>
+                        </div>
+                        <div>
+                            <label class="block text-gray-700 mb-2" for="email">Email Address</label>
+                            <input type="email" id="email" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary" required>
+                        </div>
+                        <div>
+                            <label class="block text-gray-700 mb-2" for="phone">Phone Number</label>
+                            <input type="tel" id="phone" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary" required>
+                        </div>
+                        <div>
+                            <label class="block text-gray-700 mb-2" for="service">Service Type</label>
+                            <select id="service" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary" required>
+                                <option value="" disabled selected>Select a service</option>
+                                <option value="residential">Residential Cleaning</option>
+                                <option value="commercial">Commercial Cleaning</option>
+                                <option value="carpet">Carpet & Upholstery</option>
+                                <option value="window">Window Cleaning</option>
+                                <option value="eco">Eco-Friendly Cleaning</option>
+                                <option value="specialized">Specialized Cleaning</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-gray-700 mb-2" for="date">Preferred Date</label>
+                            <input type="date" id="date" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary" required>
+                        </div>
+                        <div>
+                            <label class="block text-gray-700 mb-2" for="time">Preferred Time</label>
+                            <select id="time" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary" required>
+                                <option value="" disabled selected>Select a time</option>
+                                <option value="morning">Morning (8am-12pm)</option>
+                                <option value="afternoon">Afternoon (12pm-4pm)</option>
+                                <option value="evening">Evening (4pm-8pm)</option>
+                            </select>
+                        </div>
+                    </div>
+                    
+                    <div class="mb-6">
+                        <label class="block text-gray-700 mb-2" for="address">Address</label>
+                        <textarea id="address" rows="3" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary" required></textarea>
+                    </div>
+                    
+                    <div class="mb-6">
+                        <label class="block text-gray-700 mb-2" for="message">Special Instructions (Optional)</label>
+                        <textarea id="message" rows="4" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary" placeholder="Any specific areas to focus on, allergies, pets, access instructions, etc."></textarea>
+                    </div>
+                    
+                    <div class="flex flex-col md:flex-row justify-between items-center">
+                        <div class="mb-6 md:mb-0">
+                            <div class="text-2xl font-bold text-primary" id="servicePrice">Select a service to see price</div>
+                            <p class="text-gray-600 text-sm">Price varies based on property size and service type</p>
+                        </div>
+                        <button type="submit" class="bg-primary hover:bg-primary-dark text-white font-bold py-3 px-8 rounded-lg transition duration-300">
+                            Confirm Booking <i class="fas fa-calendar-check ml-2"></i>
+                        </button>
+                    </div>
+                </form>
+            </div>
+            
+            <div class="mt-12 grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="text-center">
+                    <div class="bg-primary text-white w-16 h-16 rounded-full flex items-center justify-center text-2xl mx-auto mb-4">
+                        <i class="fas fa-calendar-alt"></i>
+                        </div>
+                    <h3 class="text-xl font-bold text-secondary mb-2">Easy Booking</h3>
+                    <p class="text-gray-600">Book online in less than 5 minutes with our simple booking system.</p>
+                </div>
+                <div class="text-center">
+                    <div class="bg-primary text-white w-16 h-16 rounded-full flex items-center justify-center text-2xl mx-auto mb-4">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-secondary mb-2">Flexible Scheduling</h3>
+                    <p class="text-gray-600">Choose a date and time that works best for you, including weekends.</p>
+                </div>
+                <div class="text-center">
+                    <div class="bg-primary text-white w-16 h-16 rounded-full flex items-center justify-center text-2xl mx-auto mb-4">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-secondary mb-2">Satisfaction Guaranteed</h3>
+                    <p class="text-gray-600">If you're not satisfied, we'll come back and re-clean for free.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Footer -->
+    <footer id="contact" class="bg-secondary text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <a href="#" class="flex items-center space-x-2 text-2xl font-bold mb-6">
+                        <i class="fas fa-broom"></i>
+                        <span>Sparkmovepro</span>
+                    </a>
+                    <p class="text-gray-300">Professional cleaning services for residential and commercial properties. We make your space shine.</p>
+                </div>
+                
+                <div>
+                    <h3 class="text-xl font-bold mb-6">Quick Links</h3>
+                    <ul class="space-y-3">
+                        <li><a href="#home" class="text-gray-300 hover:text-white transition">Home</a></li>
+                        <li><a href="#services" class="text-gray-300 hover:text-white transition">Services</a></li>
+                        <li><a href="#booking" class="text-gray-300 hover:text-white transition">Booking</a></li>
+                        <li><a href="#about" class="text-gray-300 hover:text-white transition">About Us</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-xl font-bold mb-6">Contact Info</h3>
+                    <ul class="space-y-3 text-gray-300">
+                        <li class="flex items-center">
+                            <i class="fas fa-map-marker-alt mr-3"></i>
+                            123 Clean Street, City, State 12345
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-phone mr-3"></i>
+                            (555) 123-4567
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-envelope mr-3"></i>
+                            info@sparkmovepro.com
+                        </li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-xl font-bold mb-6">Business Hours</h3>
+                    <ul class="space-y-2 text-gray-300">
+                        <li>Monday - Friday: 7am - 8pm</li>
+                        <li>Saturday: 8am - 6pm</li>
+                        <li>Sunday: 9am - 5pm</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2023 Sparkmovepro. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+
+    <script>
+        // Mobile menu toggle
+        const menuBtn = document.getElementById('menuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+        
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+        
+        // Update price based on service selection
+        const serviceSelect = document.getElementById('service');
+        const servicePrice = document.getElementById('servicePrice');
+        
+        const priceMap = {
+            'residential': '$99 - $299',
+            'commercial': '$199 - $599',
+            'carpet': '$79 - $199',
+            'window': '$49 - $249',
+            'eco': '$109 - $349',
+            'specialized': '$149 - $499'
+        };
+        
+        serviceSelect.addEventListener('change', () => {
+            const selectedService = serviceSelect.value;
+            if (priceMap[selectedService]) {
+                servicePrice.textContent = priceMap[selectedService];
+            } else {
+                servicePrice.textContent = 'Select a service to see price';
+            }
+        });
+        
+        // Form submission
+        const bookingForm = document.getElementById('bookingForm');
+        bookingForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            
+            // Get form values
+            const name = document.getElementById('name').value;
+            const email = document.getElementById('email').value;
+            const phone = document.getElementById('phone').value;
+            const service = document.getElementById('service').value;
+            const date = document.getElementById('date').value;
+            const time = document.getElementById('time').value;
+            const address = document.getElementById('address').value;
+            const message = document.getElementById('message').value;
+            
+            // Get quote data
+            const quoteData = localStorage.getItem('cleaningQuote');
+            let quoteInfo = '';
+            if (quoteData) {
+                const quote = JSON.parse(quoteData);
+                quoteInfo = `\n\nQuote Details:\nType: ${quote.cleaningType}\nBedrooms: ${quote.bedrooms}\nBathrooms: ${quote.bathrooms}\nLiving Areas: ${quote.livingAreas}\nAdvanced Services: ${quote.advancedServices.join(', ')}\nTotal: $${quote.total}`;
+            }
+            
+            // Create email content
+            const subject = encodeURIComponent('New Cleaning Service Booking Request');
+            
+            let quoteSection = '';
+            if (quoteData) {
+                const quote = JSON.parse(quoteData);
+                quoteSection = `
+
+Quote Details:
+- Cleaning Type: ${quote.cleaningType.charAt(0).toUpperCase() + quote.cleaningType.slice(1)} Clean
+- Bedrooms: ${quote.bedrooms}
+- Bathrooms: ${quote.bathrooms}
+- Living Areas: ${quote.livingAreas}
+- Advanced Services: ${quote.advancedServices.length > 0 ? quote.advancedServices.join(', ') : 'None'}
+- Total Quote: $${quote.total}`;
+            }
+            
+            const body = encodeURIComponent(`Dear Sparkmovepro Team,
+
+I would like to book a cleaning service. Here are my details:
+
+Customer Information:
+- Name: ${name}
+- Email: ${email}
+- Phone: ${phone}
+
+Service Details:
+- Service Type: ${service}
+- Preferred Date: ${date}
+- Preferred Time: ${time}
+- Address: ${address}
+
+Additional Notes:
+${message || 'No additional notes provided.'}${quoteSection}
+
+Please contact me to confirm this booking.
+
+Best regards,
+${name}
+${email}
+${phone}`);
+            
+            // Open email client
+            window.location.href = `mailto:gabrielobioraanderson@gmail.com?subject=${subject}&body=${body}`;
+            
+            // Clear localStorage
+            localStorage.removeItem('cleaningQuote');
+            
+            // Reset form
+            bookingForm.reset();
+            document.getElementById('servicePrice').textContent = 'Select a service to see price';
+        });
+        
+        // Set minimum date for booking to today
+        const dateInput = document.getElementById('date');
+        const today = new Date().toISOString().split('T')[0];
+        dateInput.setAttribute('min', today);
+
+        // Load quote data if available
+        const quoteData = localStorage.getItem('cleaningQuote');
+        if (quoteData) {
+            const quote = JSON.parse(quoteData);
+            // Pre-fill email
+            document.getElementById('email').value = 'gabrielobioraanderson@gmail.com';
+            // Display quote summary
+            const servicePrice = document.getElementById('servicePrice');
+            servicePrice.textContent = `Quote: $${quote.total} (${quote.cleaningType} clean, ${quote.bedrooms} bed, ${quote.bathrooms} bath, ${quote.livingAreas} living, ${quote.advancedServices.length} advanced)`;
+        }
+    </script>
+</body>
+</html>
+                        

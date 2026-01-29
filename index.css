@@ -1,0 +1,56 @@
+@import "tailwind";
+
+
+@layer utilities {
+  @keyframes open-menu {
+    0% {
+      transform: scaleY(0);
+    }
+
+    80% {
+      transform: scaleY(1.2);
+    }
+
+    100% {
+      transform: scaleY(1);
+    }
+  }
+
+  .animate-open-menu {
+    animation: open-menu 0.5s ease-in-out forwards;
+  }
+}
+
+/***DEFAULT CSS**/
+
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  line-height: 1.5;
+  overflow-x: hidden;
+  z-index: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+:root {
+  --background--: #090a13;
+}
+
+html {
+  overflow-x: hidden;
+  max-width: 100%;
+}
+
+a {
+  text-decoration: none;
+}
+
+.zues {
+  text-shadow: 0px 0px 6px black;
+}
